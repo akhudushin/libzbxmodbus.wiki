@@ -1,0 +1,10 @@
+  - Tools required:
+    - autoconf
+    - automake
+    - libtool
+    - pkg-config
+  - `git clone --recursive https://github.com/akhudushin/libzbxmodbus.git`
+  - Run `autogen.sh`
+  - `./configure --prefix=/usr/local --enable-zabbix-[2|3|3.2]`
+  - `gmake`
+  - `gmake install`  
